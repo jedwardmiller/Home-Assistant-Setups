@@ -17,3 +17,9 @@ Also built in:
 Automatic info line, for example “Heating · 68° inside · set to 70°”. You can write your own with {state}, {attr:...} and {last_changed}, the same as on the Folio Card.
 Tap toggles things that can be switched; hold opens the details window.
 The tab fades when a light or switch is off.
+
+type: custom:capsule-card
+entity: climate.my_ecobee
+side: right
+color: sky
+tab: state        # shows "68°" in the colored tab
